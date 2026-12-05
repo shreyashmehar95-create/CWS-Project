@@ -1,4 +1,4 @@
-# CWS Mini Project – UI/UX Design
+# CWS Mini Project 
 
 ## Project Overview
 This project is developed as part of the Computer Workshop (CWS) subject. The project focuses on designing a user-friendly website interface using Figma.
