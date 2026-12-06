@@ -1,0 +1,261 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <title>Movie House - Movie App</title>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet">
+  <style>
+    body { background-color: #141414; color: #fff; font-family: Arial, sans-serif; }
+    header { background-color: #000; border-bottom: 2px solid #e50914; padding: 10px; }
+    .redBtn { background-color: #e50914; color: #fff; border: none; padding: 6px 14px; font-weight: bold; text-decoration: none; display: inline-block; }
+    .cardBox { background-color: #1f1f1f; border: 1px solid #333; padding: 6px; margin-bottom: 12px; }
+    .genreBtn { background-color: #222; border: 1px solid #444; padding: 14px; margin-bottom: 10px; text-align: center; }
+    .genreBtn:hover, .redBtn:hover { background-color: #b20710; }
+    section { padding: 24px 0; border-bottom: 1px solid #2b2b2b; }
+    @keyframes blink { from { color: #e50914; } to { color: #ff7675; } }
+    .logo { animation: blink 2s infinite alternate; margin: 0; font-weight: bold; }
+  </style>
+</head>
+<body>
+
+  <header>
+    <div class="container d-flex justify-content-between align-items-center">
+      <h3 class="logo">Movie House</h3>
+      <nav class="navbar navbar-expand navbar-dark p-0">
+        <ul class="navbar-nav">
+          <li class="nav-item"><a class="nav-link text-white" href="#home">Home</a></li>
+          <li class="nav-item"><a class="nav-link text-white" href="#cat">Category</a></li>
+          <li class="nav-item"><a class="nav-link text-white" href="#search">Search</a></li>
+          <li class="nav-item"><a class="nav-link text-white" href="#movie">Movie Details</a></li>
+          <li class="nav-item"><a class="nav-link text-white" href="#login">Sign In</a></li>
+        </ul>
+      </nav>
+    </div>
+  </header>
+
+  <section id="home" class="container">
+    <h5>Trending Movies</h5>
+    <div class="row mb-3">
+      <div class="col-md-3 col-6">
+        <div class="cardBox">
+          <a href="#movie" class="text-white text-decoration-none">
+            <figure class="m-0">
+              <img src="C:\Users\Samgrah\Downloads\images (3).jpg" class="img-fluid rounded" alt="Ramayana: Part One">
+              <figcaption class="mt-1"><b>Ramayana: Part One</b></figcaption>
+            </figure>
+          </a>
+        </div>
+      </div>
+      <div class="col-md-3 col-6">
+        <div class="cardBox">
+          <a href="#movie" class="text-white text-decoration-none">
+            <img src="C:\Users\Samgrah\Downloads\images (2).jpg" class="img-fluid rounded" alt="Avengers: Doomsday">
+            <p class="mt-1 mb-0">Avengers: Doomsday</p>
+          </a>
+        </div>
+      </div>
+      <div class="col-md-3 col-6">
+        <div class="cardBox">
+          <a href="#movie" class="text-white text-decoration-none">
+            <img src="C:\Users\Samgrah\Downloads\GMZ_KV2_Web_2025x3000_GKIDS-WIMAX_1.webp" class="img-fluid rounded" alt="Godzilla Minus Zero">
+            <p class="mt-1 mb-0">Godzilla Minus Zero</p>
+          </a>
+        </div>
+      </div>
+      <div class="col-md-3 col-6">
+        <div class="cardBox">
+          <a href="#movie" class="text-white text-decoration-none">
+            <img src="C:\Users\Samgrah\Downloads\images (4).jpg" class="img-fluid rounded" alt="Drishyam 3">
+            <p class="mt-1 mb-0">Drishyam 3</p>
+          </a>
+        </div>
+      </div>
+    </div>
+    <hr>
+    <div class="row">
+      <div class="col-6">
+        <h6>Top 3 Movies</h6>
+        <ol>
+          <li><b>Ramayana: Part One</b></li>
+          <li><i>Avengers: Doomsday</i></li>
+          <li><u>Godzilla Minus Zero</u></li>
+        </ol>
+      </div>
+      <div class="col-6">
+        <h6>Features</h6>
+        <ul>
+          <li>HD Streaming</li>
+          <li>Multi-language Audio</li>
+          <li>User Reviews</li>
+        </ul>
+      </div>
+    </div>
+  </section>
+
+  <section id="cat" class="container">
+    <a href="#home" class="btn btn-secondary btn-sm mb-3">Back</a>
+    <h4>Categories</h4>
+    <div class="row">
+      <div class="col-md-3 col-6"><div class="genreBtn"><a href="#search" class="text-white text-decoration-none d-block">Action</a></div></div>
+      <div class="col-md-3 col-6"><div class="genreBtn"><a href="#search" class="text-white text-decoration-none d-block">Adventure</a></div></div>
+      <div class="col-md-3 col-6"><div class="genreBtn"><a href="#search" class="text-white text-decoration-none d-block">Animated</a></div></div>
+      <div class="col-md-3 col-6"><div class="genreBtn"><a href="#search" class="text-white text-decoration-none d-block">Biopic</a></div></div>
+      <div class="col-md-3 col-6"><div class="genreBtn"><a href="#search" class="text-white text-decoration-none d-block">Comedy</a></div></div>
+      <div class="col-md-3 col-6"><div class="genreBtn"><a href="#search" class="text-white text-decoration-none d-block">Crime Thriller</a></div></div>
+      <div class="col-md-3 col-6"><div class="genreBtn"><a href="#movie" class="text-white text-decoration-none d-block">Epic</a></div></div>
+      <div class="col-md-3 col-6"><div class="genreBtn"><a href="#movie" class="text-white text-decoration-none d-block">Mythology</a></div></div>
+    </div>
+  </section>
+
+  <section id="search" class="container">
+    <a href="#home" class="btn btn-secondary btn-sm mb-3">Back</a>
+    <h4>Find your next watch</h4>
+    <form action="#search" method="get" class="row mb-3">
+      <div class="col-8"><input type="text" name="q" class="form-control" value="Ramayana"></div>
+      <div class="col-4"><button type="submit" class="redBtn w-100">Search</button></div>
+    </form>
+    <h5>Results for "Ramayana"</h5>
+    <div class="row align-items-center mt-2">
+      <div class="col-md-3 col-6">
+        <img src="C:\Users\Samgrah\Downloads\images (6).jpg" class="img-fluid rounded" alt="Ramayana Poster">
+      </div>
+      <div class="col-md-6">
+        <h5>Ramayana: Part One</h5>
+        <p>2026 &bull; 3H 15MIN</p>
+        <a href="#movie" class="redBtn">View Movie</a>
+      </div>
+    </div>
+  </section>
+
+  <section id="movie" class="container">
+    <a href="#home" class="btn btn-secondary btn-sm mb-3">Back</a>
+    <div class="row align-items-center mb-3">
+      <div class="col-md-3 col-5">
+        <img src="C:\Users\Samgrah\Downloads\images (6).jpg" class="img-fluid rounded" alt="Ramayana Poster">
+      </div>
+      <div class="col-md-9 col-7">
+        <h3>Ramayana: Part One</h3>
+        <p>Movie &bull; 2026 &bull; 3h 15m</p>
+        <p>Follows the early life of Prince Rama, his marriage to Princess Sita, his exile, and his rivalry with King Ravana.</p>
+        <a href="#media" class="redBtn">PLAY</a>
+      </div>
+    </div>
+
+    <h5>Cast</h5>
+    <div class="row text-center mb-3">
+      <div class="col-4 col-md-2">
+        <img src="C:\Users\Samgrah\Downloads\Ranbir_Kapoor.jpg" class="rounded-circle img-fluid" alt="Ranbir Kapoor">
+        <p class="small">Ranbir K.</p>
+      </div>
+      <div class="col-4 col-md-2">
+        <img src="C:\Users\Samgrah\Downloads\Sai_Pallavi_attending_the_world_premiere_of_Ramayana_Part_1_in_Los_Angeles.jpg.webp" class="rounded-circle img-fluid" alt="Sai Pallavi">
+        <p class="small">Sai Pallavi</p>
+      </div>
+      <div class="col-4 col-md-2">
+        <img src="C:\Users\Samgrah\Downloads\Yash_during_toxic_trailer_launch_event.jpg.webp" class="rounded-circle img-fluid" alt="Yash">
+        <p class="small">Yash</p>
+      </div>
+    </div>
+
+    <div id="media" class="row mb-3">
+      <div class="col-md-6">
+        <h6>Movie clip and Audio</h6>
+        <video width="100%" height="180" controls>
+          <source src="C:\Users\Samgrah\Videos\Screen Recordings\Screen Recording 2026-11-22 135414.mp4" type="video/mp4">
+        </video>
+      </div>
+      <div class="col-md-6">
+        <h6>Location Map</h6>
+        <iframe src="https://www.openstreetmap.org/export/embed.html?bbox=82.18%2C26.78%2C82.22%2C26.81&amp;layer=mapnik" width="100%" height="220"></iframe>
+      </div>
+    </div>
+
+    <table border="1" cellpadding="6" width="100%" class="table table-dark table-bordered mb-3">
+      <caption>Show Schedule</caption>
+      <thead>
+        <tr><th>Region</th><th>Slot 1</th><th>Slot 2</th><th>Break</th><th>Prime</th></tr>
+      </thead>
+      <tbody>
+        <tr><td rowspan="2">India</td><td>Hindi</td><td>Regional</td><td rowspan="2">Interval</td><td>8:00 PM</td></tr>
+        <tr><td colspan="2">IMAX Special Show</td><td>10:00 PM</td></tr>
+      </tbody>
+    </table>
+
+    <details class="mb-3">
+      <summary>More Details</summary>
+      <p>Available in 4K with Dolby Audio.</p>
+    </details>
+
+    <div class="card bg-dark text-white">
+      <div class="card-header">Review</div>
+      <div class="card-body">
+        <form>
+          <textarea class="form-control mb-2" rows="2" placeholder="write your review" required></textarea>
+          <button type="submit" class="redBtn">Submit</button>
+          <button type="reset" class="btn btn-secondary">Clear</button>
+        </form>
+      </div>
+    </div>
+  </section>
+
+  <section id="login" class="container">
+    <a href="#home" class="btn btn-secondary btn-sm mb-3">Back</a>
+    <div class="row">
+      <div class="col-md-4 mb-3">
+        <div class="card bg-black text-white border-secondary p-3">
+          <h4>Sign In</h4>
+          <form>
+            <div class="mb-2"><label class="form-label">User Id</label><input type="text" class="form-control" required></div>
+            <div class="mb-3"><label class="form-label">Password</label><input type="password" class="form-control" required></div>
+            <button type="submit" class="redBtn w-100">Sign In</button>
+          </form>
+        </div>
+      </div>
+
+      <div class="col-md-8">
+        <div class="card bg-dark text-white">
+          <div class="card-header">Registration Form</div>
+          <div class="card-body">
+            <form>
+              <input type="hidden" name="formType" value="reg">
+              <div class="row">
+                <div class="col-md-6 mb-2"><label class="form-label">First Name</label><input type="text" class="form-control" required></div>
+                <div class="col-md-6 mb-2"><label class="form-label">Last Name</label><input type="text" class="form-control" required></div>
+                <div class="col-md-6 mb-2"><label class="form-label">Email</label><input type="email" class="form-control" required></div>
+                <div class="col-md-6 mb-2"><label class="form-label">DOB</label><input type="date" class="form-control" required></div>
+                <div class="col-md-6 mb-2">
+                  <label class="form-label">Department</label>
+                  <select class="form-select"><option>CSE</option><option>IT</option><option>ECE</option></select>
+                </div>
+                <div class="col-md-6 mb-2">
+                  <label class="form-label d-block">Gender</label>
+                  <div class="form-check form-check-inline"><input class="form-check-input" type="radio" name="gen" value="Male" checked><label class="form-check-label">Male</label></div>
+                  <div class="form-check form-check-inline"><input class="form-check-input" type="radio" name="gen" value="Female"><label class="form-check-label">Female</label></div>
+                </div>
+                <div class="col-md-6 mb-2"><label class="form-label">Rating</label><input type="range" class="form-range"></div>
+                <div class="col-md-6 mb-2"><label class="form-label">Upload ID</label><input type="file" class="form-control"></div>
+              </div>
+              <div class="form-check mb-2"><input class="form-check-input" type="checkbox" required><label class="form-check-label">Accept Terms &amp; Conditions</label></div>
+              <button type="submit" class="redBtn">Submit</button>
+              <button type="reset" class="btn btn-secondary">Clear</button>
+            </form>
+
+            <table border="1" cellpadding="5" width="100%" class="table table-dark table-bordered mt-3">
+              <thead>
+                <tr><th>Name</th><th>Email</th><th>DOB</th><th>Dept</th><th>Gender</th></tr>
+              </thead>
+              <tbody>
+                <tr><td>Ranbir kapoor</td><td>Rkapoor@gmail.com</td><td>1990-07-07</td><td>CSE</td><td>Male</td></tr>
+              </tbody>
+            </table>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <footer><center><hr><p>Movie House &bull; Mini Project CWS-TA2</p></center></footer>
+
+</body>
+</html>
